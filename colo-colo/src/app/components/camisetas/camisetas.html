@@ -1,1 +1,20 @@
-<p>camisetas works!</p>
+<h2 class="sec-title display" id="camisetas">La <em>camiseta</em></h2>
+<div class="kits">
+  <div class="kit"><svg viewBox="0 0 200 200" aria-label="Camiseta blanca"><path d="M60 20 L20 50 L40 85 L60 72 L60 180 L140 180 L140 72 L160 85 L180 50 L140 20 Q100 52 60 20Z" fill="#f5f5f5" stroke="#0a0a0a" stroke-width="4"/><path d="M60 20 Q100 52 140 20" fill="none" stroke="#0a0a0a" stroke-width="8"/><path d="M20 50 L40 85 M180 50 L160 85" stroke="#0a0a0a" stroke-width="8"/><circle cx="100" cy="100" r="14" fill="#0a0a0a"/></svg><h3>Local · Blanca</h3><p>El blanco que da el nombre a “el Albo”.</p></div>
+  <div class="kit"><svg viewBox="0 0 200 200" aria-label="Camiseta negra"><path d="M60 20 L20 50 L40 85 L60 72 L60 180 L140 180 L140 72 L160 85 L180 50 L140 20 Q100 52 60 20Z" fill="#111" stroke="#f5f5f5" stroke-width="4"/><path d="M60 20 Q100 52 140 20" fill="none" stroke="#f5f5f5" stroke-width="8"/><path d="M20 50 L40 85 M180 50 L160 85" stroke="#f5f5f5" stroke-width="8"/><circle cx="100" cy="100" r="14" fill="#e4002b"/></svg><h3>Visita · Negra</h3><p>El negro, para jugar lejos del Monumental.</p></div>
+</div>
+<h2 class='sec-title display' id='destacadas'>Camisetas <em>destacadas</em></h2>
+<div class='fk' id='fk'>
+  @for (k of kits; track k.n) {
+    <div class="kit">
+      <svg viewBox="0 0 200 200" [attr.aria-label]="k.n">
+        <path d="M60 20 L20 50 L40 85 L60 72 L60 180 L140 180 L140 72 L160 85 L180 50 L140 20 Q100 52 60 20Z" [attr.fill]="k.b" [attr.stroke]="k.t" stroke-width="4"/>
+        <path d="M60 20 Q100 52 140 20" fill="none" [attr.stroke]="k.t" stroke-width="8"/>
+        <path d="M20 50 L40 85 M180 50 L160 85" [attr.stroke]="k.t" stroke-width="8"/>
+        <text x="100" y="122" text-anchor="middle" font-size="34" [attr.fill]="k.t">{{ k.x }}</text>
+      </svg>
+      <small>{{ k.y }}</small><h3>{{ k.n }}</h3><p>{{ k.d }}</p>
+    </div>
+  }
+</div>
+<p class='note'>Ilustraciones inspiradas en la camiseta albo, no son réplicas oficiales.</p>

@@ -1,1 +1,22 @@
-<p>estrellas works!</p>
+<h2 class="sec-title display" id="titulos">Las 35 <em>estrellas</em></h2>
+<div class="titles">
+  <div class="chips">
+    @for (t of titulos; track $index) {
+      <button class="chip" [class.on]="sel() === $index" (click)="sel.set($index)">{{ t[0] }}<small>{{ t[1] || 'Liga' }}</small></button>
+    }
+  </div>
+  <div class="det">
+    <div class="tag">Estrella {{ sel() + 1 }} · {{ titulos[sel()][1] || 'Campeonato Nacional' }}</div>
+    <h3>{{ anio }}</h3>
+    <p>{{ notas[anio] || 'Una estrella más para el más campeón de Chile.' }}</p>
+    <svg class="pitch" viewBox="0 0 300 440">
+      <rect width="300" height="440" rx="14" fill="#17632b"/>
+      <g fill="none" stroke="#ffffffaa" stroke-width="2"><rect x="12" y="12" width="276" height="416"/><path d="M12 220H288"/><circle cx="150" cy="220" r="38"/><rect x="80" y="12" width="140" height="60"/><rect x="80" y="368" width="140" height="60"/></g>
+      @for (p of formacion?.p; track p[0]) {
+        <circle [attr.cx]="p[1]" [attr.cy]="p[2]" r="15" fill="#f5f5f5" stroke="#0a0a0a" stroke-width="3"/>
+        <text [attr.x]="p[1]" [attr.y]="p[2] + 30" fill="#fff" font-size="11" text-anchor="middle" font-weight="600">{{ p[0] }}</text>
+      }
+    </svg>
+    <p>{{ formacion ? 'Formación ' + formacion.f + ' (posiciones aproximadas).' : 'Formación por completar para este título.' }}</p>
+  </div>
+</div>

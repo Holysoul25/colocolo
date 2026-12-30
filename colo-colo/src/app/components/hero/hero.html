@@ -1,1 +1,11 @@
-<p>hero works!</p>
+<section class="hero" id="hero">
+  <div class="layer" data-speed="0.15"></div>
+  <div class="sun" data-speed="0.3"></div>
+  <svg class="stadium" data-speed="0.5" viewBox="0 0 1200 220" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 220V150L120 135 300 120 600 105 900 120 1080 135 1200 150V220Z" fill="#050505"/>
+    <g stroke="#050505" stroke-width="6"><path d="M180 130V20M1020 130V20M180 20h-30M180 20h30M1020 20h-30M1020 20h30"/></g>
+    <g fill="#fff" opacity=".9"><circle cx="150" cy="20" r="4"/><circle cx="180" cy="20" r="4"/><circle cx="210" cy="20" r="4"/><circle cx="990" cy="20" r="4"/><circle cx="1020" cy="20" r="4"/><circle cx="1050" cy="20" r="4"/></g>
+  </svg>
+  <h1 class="title display" id="title">@for (l of letras; track $index) {<span>{{ l }}</span>}</h1>
+  <div class="sub">El Cacique · Estadio Monumental</div>
+</section>

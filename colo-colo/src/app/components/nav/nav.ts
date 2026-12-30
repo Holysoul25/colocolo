@@ -1,9 +1,15 @@
 import { Component } from '@angular/core';
+import gsap from 'gsap';
+import { animar } from '../../animar';
 
 @Component({
-  imports: [],
   selector: 'app-nav',
-  styleUrl: './nav.css',
   templateUrl: './nav.html',
 })
-export class Nav {}
+export class Nav {
+  constructor() {
+    animar((root) => {
+
+    });
+  }
+}

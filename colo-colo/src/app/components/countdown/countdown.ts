@@ -4,6 +4,7 @@ import { Component, signal, OnInit, OnDestroy } from '@angular/core';
   selector: 'app-countdown',
   template: `
     <section class="cd" id="cd">
+      <h3>Próximo partido</h3>
       <p>{{ next.m }} · {{ next.c }}</p>
       @if (left().done) { <b class="display">¡Es hora de alentar!</b> }
       @else {

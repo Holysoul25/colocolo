@@ -1,0 +1,4 @@
+.stad{position:relative;height:80vh;min-height:420px;max-width:1200px;margin:0 auto 14vh;border-radius:18px;overflow:hidden;border:1px solid #222}
+.hint{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#aaa;pointer-events:none;z-index:1}
+/* el canvas lo crea three.js, por eso necesita ::ng-deep */
+:host ::ng-deep .stad canvas{display:block;width:100%;height:100%;touch-action:pan-y;cursor:grab}

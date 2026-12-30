@@ -1,0 +1,6 @@
+.cd{padding:14vh 6vw;text-align:center;border-top:1px solid #1d1d1d}
+.cd p{color:#bbb;margin-top:1.5vh}
+.cd-grid{display:flex;justify-content:center;gap:clamp(10px,3vw,40px);margin-top:5vh}
+.cd-grid div{min-width:64px}
+.cd-grid b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:clamp(48px,11vw,150px);line-height:1}
+.cd-grid span{font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:#888}

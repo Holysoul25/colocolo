@@ -35,7 +35,7 @@ export class Estadio implements AfterViewInit, OnDestroy {
     });
 
     let ang = .6, rad = 85, drag = false, lastX = 0, vis = true;
-    const size = () => { const w = box.clientWidth, h = box.clientHeight; this.renderer.setSize(w, h); cam.aspect = w / h; cam.updateProjectionMatrix(); };
+    const size = () => { const w = box.clientWidth, h = box.clientHeight; this.renderer.setSize(w, h); cam.aspect = w / h; cam.fov = w < h ? 70 : 45; cam.updateProjectionMatrix(); };
     size(); addEventListener('resize', size);
     const cv = this.renderer.domElement;
     cv.addEventListener('pointerdown', e => { drag = true; lastX = e.clientX; });
